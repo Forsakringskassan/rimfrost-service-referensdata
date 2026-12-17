@@ -2,6 +2,17 @@
 
 Changelog of rimfrost-service-referensdata.
 
+## 1.1.4 (2026-12-17)
+
+### Bug Fixes
+
+-  implement the new openapi spec ([61ce1](https://github.com/Forsakringskassan/rimfrost-service-referensdata/commit/61ce10bb60a2c0e) Nils Elveros)  
+
+### Dependency updates
+
+- update forsakringskassan/.github digest to 1c8b290 ([d3e03](https://github.com/Forsakringskassan/rimfrost-service-referensdata/commit/d3e03a80cfb5097) renovate[bot])  
+## rimfrost-1_3 (2026-11-19)
+
 ## 1.1.3 (2026-11-07)
 
 ### Bug Fixes
