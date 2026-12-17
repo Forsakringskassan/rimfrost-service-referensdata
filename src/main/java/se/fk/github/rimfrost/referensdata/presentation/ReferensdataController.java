@@ -130,6 +130,23 @@ public class ReferensdataController implements ReferensdataControllerApi
    }
 
    @GET
+   @Path("/handelsestatustyp/{referensdata_id}")
+   @Override
+   public Referensdata getHandelsestatustyp(@PathParam("referensdata_id") String referensdataId)
+   {
+      return getHandelsestatustyper().stream().filter(r -> r.getId().equals(referensdataId)).findFirst()
+            .orElseThrow(NotFoundException::new);
+   }
+
+   @GET
+   @Path("/handelsestatustyp")
+   @Override
+   public List<Referensdata> getHandelsestatustyper()
+   {
+      return provider.getHandelsestatustyper();
+   }
+
+   @GET
    @Path("/idtyp/{referensdata_id}")
    @Override
    public Referensdata getIdtyp(@PathParam("referensdata_id") String referensdataId)
@@ -143,6 +160,40 @@ public class ReferensdataController implements ReferensdataControllerApi
    public List<Referensdata> getIdtyper()
    {
       return provider.getIdtyper();
+   }
+
+   @GET
+   @Path("/kanaltyp/{referensdata_id}")
+   @Override
+   public Referensdata getKanaltyp(@PathParam("referensdata_id") String referensdataId)
+   {
+      return getKanaltyper().stream().filter(r -> r.getId().equals(referensdataId)).findFirst()
+            .orElseThrow(NotFoundException::new);
+   }
+
+   @GET
+   @Path("/kanaltyp")
+   @Override
+   public List<Referensdata> getKanaltyper()
+   {
+      return provider.getKanaltyper();
+   }
+
+   @GET
+   @Path("/uppgiftlamnandetyp/{referensdata_id}")
+   @Override
+   public Referensdata getUppgiftlamnandetyp(@PathParam("referensdata_id") String referensdataId)
+   {
+      return getUppgiftlamnandetyper().stream().filter(r -> r.getId().equals(referensdataId)).findFirst()
+            .orElseThrow(NotFoundException::new);
+   }
+
+   @GET
+   @Path("/uppgiftlamnandetyp")
+   @Override
+   public List<Referensdata> getUppgiftlamnandetyper()
+   {
+      return provider.getUppgiftlamnandetyper();
    }
 
    @GET

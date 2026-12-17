@@ -52,12 +52,33 @@ public class ReferensdataProvider
          createReferensdata("f5d66c96-32a1-4dcc-8149-f90f608590bb", "INVANTAR_INFORMATION_FRAN_KUND",
                "Väntar på information från dig (kunden)")));
 
+   private final static List<Referensdata> HANDELSESTATUSTYPER = new ArrayList<>(List.of(
+         createReferensdata("7fc85f8a-675d-4531-897a-18d87b2b8152", "NY", "Ny"),
+         createReferensdata("07eeb454-342b-435f-8fc3-050a22e01fde", "BEARBETAS", "Bearbetas"),
+         createReferensdata("50ca5320-5229-4288-ade7-4651ed37f337", "HANTERAD", "Hanterad")));
+
    private final static List<Referensdata> IDTYPER = new ArrayList<>(List.of(
          createReferensdata("c5f2e2b4-9143-4160-8f4b-30c172f0ac05", "PNR", "Pnr"),
          createReferensdata("da36a3d4-5e6d-4baa-8fac-390bec043204", "KUNDID", "KundID"),
          createReferensdata("116759e4-18fd-4209-849c-90abbd257d22", "KORTNUMMER", "Kortnummer"),
          createReferensdata("1b1c2e3f-500e-487d-84b6-079dc662c2be", "ORGNUMMER", "Orgnummer"),
          createReferensdata("15941878-cd6a-4730-9337-5a9fcb5d7fea", "REGNR", "Regnr (husdjur)")));
+
+   private final static List<Referensdata> KANALTYPER = new ArrayList<>(List.of(
+         createReferensdata("438311af-95ed-4dd9-bd00-3499401b4ba3", "TELEFON", "Telefon"),
+         createReferensdata("3b704508-d2ca-4f4f-b9ea-079d8b266941", "PERSONLIGT_MOTE", "Personligt möte"),
+         createReferensdata("4a21b7ec-c98d-4a2a-9274-04812cebea9b", "DIGITALT_MOTE", "Digitalt möte"),
+         createReferensdata("f2671294-7db4-49d8-9272-b9b7be0188e4", "INLOGGAT_LAGE", "Inloggat läge"),
+         createReferensdata("027df412-e7c0-432e-a081-a27007c76e4c", "OINLOGGAT_LAGE", "Oinloggat läge"),
+         createReferensdata("210c341f-6ba0-459b-87d4-0593aca40f55", "FYSISKT_BREV", "Fysiskt brev"),
+         createReferensdata("0bc2669e-66a9-4224-bd32-d977032a1b79", "DIGITALT_BREV", "Digitalt brev"),
+         createReferensdata("8bf63b90-c033-421f-be35-fda5ee9872ea", "INFORMATIONSUTBYTE", "Informationsutbyte"),
+         createReferensdata("91f0b67b-8554-4d88-af20-c131d3c6fd9b", "FIL", "Fil"),
+         createReferensdata("4e0ee105-d1a1-4c14-a495-d85a23b7e27b", "DIGITALT_INTYG", "Digitalt intyg")));
+
+   private final static List<Referensdata> UPPGIFTLAMNANDETYPER = new ArrayList<>(List.of(
+         createReferensdata("08de292f-e64b-4d31-904e-64510ff52a8e", "INKOMMEN_HANDLING", "Inkommen handling"),
+         createReferensdata("63d0e295-f168-44a3-99bc-dafa1dbfffbc", "UPPRATTAD_HANDLING", "Upprättad handling")));
 
    private final static List<Referensdata> UPPGIFTSTATUSTYPER = new ArrayList<>(List.of(
          createReferensdata("1", "PLANERAD", "Planerad"),
@@ -108,9 +129,24 @@ public class ReferensdataProvider
       return FSSAINFORMATIONSTYPER;
    }
 
+   public List<Referensdata> getHandelsestatustyper()
+   {
+      return HANDELSESTATUSTYPER;
+   }
+
    public List<Referensdata> getIdtyper()
    {
       return IDTYPER;
+   }
+
+   public List<Referensdata> getKanaltyper()
+   {
+      return KANALTYPER;
+   }
+
+   public List<Referensdata> getUppgiftlamnandetyper()
+   {
+      return UPPGIFTLAMNANDETYPER;
    }
 
    public List<Referensdata> getUppgiftstatustyper()
