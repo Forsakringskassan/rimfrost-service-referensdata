@@ -2,6 +2,19 @@
 
 Changelog of rimfrost-service-referensdata.
 
+## 1.2.0 (2026-12-28)
+
+### Features
+
+-  lägg till dep-check workflow för interna beroenden ([23d1b](https://github.com/Forsakringskassan/rimfrost-service-referensdata/commit/23d1bc1a5dcb286) Ulf Slunga)  
+
+### Bug Fixes
+
+-  **deps**  update dependency se.fk.rimfrost:rimfrost-service-referensdata-openapi-jaxrs-spec to v1.1.5 ([b809f](https://github.com/Forsakringskassan/rimfrost-service-referensdata/commit/b809ff2542bff48) renovate[bot])  
+
+### Dependency updates
+
+- update forsakringskassan/.github digest to 28e041c ([a0187](https://github.com/Forsakringskassan/rimfrost-service-referensdata/commit/a0187025ba2f518) renovate[bot])  
 ## 1.1.4 (2026-12-17)
 
 ### Bug Fixes
